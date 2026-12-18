@@ -104,8 +104,8 @@ test('solutions need the teacher password; the chapter test has no hints', async
   await expect(card(page, '13-5').locator('.tafel')).toContainText('48');
 });
 
-test('nothing is sent anywhere except the web font request', async ({ page, baseURL }) => {
-  const other = []; page.on('request', r => { const u = new URL(r.url()); if (!r.url().startsWith(baseURL) && !/^(data|blob):/.test(r.url()) && !/fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)) other.push(r.url()); });
+test('nothing is sent to or loaded from another server', async ({ page, baseURL }) => {
+  const other = []; page.on('request', r => { if (!r.url().startsWith(baseURL) && !/^(data|blob):/.test(r.url())) other.push(r.url()); });
   await start(page, '#k1-2'); await answer(page, '13-5', '48');
   expect(other).toEqual([]);
 });

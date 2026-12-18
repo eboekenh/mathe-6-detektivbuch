@@ -24,7 +24,7 @@ Between two lessons learners work alone. They do not know whether an answer is r
 | US-04 | As a learner, I want a hint instead of the solution. | A wrong answer shows one more hint and never the result. | a wrong answer shows a hint |
 | US-05 | As a learner, I want to continue where I stopped. | Points and answers are still there after a reload. | progress survives a reload |
 | US-06 | As a teacher, I want to decide when a solution is shown. | Solutions need a password; the chapter test offers no hints. | solutions need the teacher password |
-| US-07 | As a parent, I want no account and no data collection. | No requests other than the web fonts. | nothing is sent anywhere |
+| US-07 | As a parent, I want no account and no data collection. | No requests to other servers, also not for fonts. | nothing is sent to or loaded from another server |
 | US-08 | As a learner, I want to use my phone. | No sideways scrolling at 360 px; no serious accessibility violations. | 360 px, accessibility |
 
 ## Decisions

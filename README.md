@@ -57,7 +57,7 @@ Problem, users, user stories, acceptance criteria, decisions and backlog are doc
 - Progress is stored only in this browser (`localStorage`). Nothing is sent to a server, to this repository or to me.
 - Other browsers or devices start fresh. Clearing site data deletes the progress. Teacher mode can save a backup file.
 - The teacher password is set by whoever uses the page. It keeps learners from peeking; it is not a security feature.
-- The only external requests are the web fonts from Google Fonts.
+- The page makes no external requests. The web fonts are part of this repository (SIL Open Font License, see `fonts/`).
 
 ## Tech
 
