@@ -1,0 +1,2130 @@
+{
+ "toc": [
+  {
+   "kind": "chapter",
+   "no": 1,
+   "title": "Kapitel 1: Teilbarkeit",
+   "page": 10
+  },
+  {
+   "kind": "section",
+   "title": "Kapitelplan",
+   "page": 11
+  },
+  {
+   "kind": "section",
+   "title": "Teiler und Vielfache",
+   "page": 12
+  },
+  {
+   "kind": "section",
+   "title": "Teilermengen und Vielfachenmengen",
+   "page": 14
+  },
+  {
+   "kind": "section",
+   "title": "Größter gemeinsamer Teiler (ggT)",
+   "page": 16
+  },
+  {
+   "kind": "section",
+   "title": "Kleinstes gemeinsames Vielfaches (kgV)",
+   "page": 18
+  },
+  {
+   "kind": "section",
+   "title": "Teilbarkeitsregeln",
+   "page": 20
+  },
+  {
+   "kind": "section",
+   "title": "Primzahlen",
+   "page": 24
+  },
+  {
+   "kind": "section",
+   "title": "Primfaktorzerlegung",
+   "page": 28
+  },
+  {
+   "kind": "section",
+   "title": "ggT und kgV mit Primfaktoren",
+   "page": 31
+  },
+  {
+   "kind": "section",
+   "title": "Großes Detektivtraining",
+   "page": 34
+  },
+  {
+   "kind": "section",
+   "title": "Knobelstationen",
+   "page": 36
+  },
+  {
+   "kind": "section",
+   "title": "Kapiteltest",
+   "page": 38
+  },
+  {
+   "kind": "section",
+   "title": "Mein Lernstand",
+   "page": 41
+  },
+  {
+   "kind": "section",
+   "title": "Wissen kompakt",
+   "page": 42
+  }
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "b": []
+  },
+  {
+   "n": 2,
+   "b": [
+    {
+     "t": "h",
+     "text": "So nutzt du das Buch"
+    },
+    {
+     "t": "box",
+     "kw": "PLAN",
+     "title": "Kapitelarbeit",
+     "lines": [
+      "Jedes Kapitel beginnt mit einem Überblick und endet mit Kapiteltest, Selbsteinschätzung und einer kompakten Wissensseite."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "WEG",
+     "title": "Beim Üben",
+     "lines": [
+      "Erklärung lesen - Beispiel nachvollziehen - Aufgabe lösen - Ergebnis kontrollieren - Unsicherheit markieren."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "GEO",
+     "title": "Zeichnungen und Konstruktionen",
+     "lines": [
+      "Mit gespitztem Bleistift arbeiten, Hilfslinien sichtbar lassen und Punkte, Strecken, Winkel und Einheiten vollständig beschriften."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Meine Ziele"
+    },
+    {
+     "t": "fields",
+     "labels": [
+      "Das möchte ich sicherer können",
+      "Mein nächster Schritt"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "b": []
+  },
+  {
+   "n": 4,
+   "b": []
+  },
+  {
+   "n": 5,
+   "b": []
+  },
+  {
+   "n": 6,
+   "b": []
+  },
+  {
+   "n": 7,
+   "b": []
+  },
+  {
+   "n": 8,
+   "b": []
+  },
+  {
+   "n": 9,
+   "b": []
+  },
+  {
+   "n": 10,
+   "b": [
+    {
+     "t": "cover",
+     "title": "TEILBARKEIT",
+     "sub": "Teiler, Vielfache, ggT, kgV, Teilbarkeitsregeln und Primzahlen",
+     "clue": "Welche Zahlen teilen 36 ohne Rest?"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "b": [
+    {
+     "t": "h",
+     "text": "So arbeitest du mit diesem Buch"
+    },
+    {
+     "t": "p",
+     "text": "Dieses Kapitel führt dich Schritt für Schritt durch die Teilbarkeit. Du brauchst ein Heft, einen Bleistift und manchmal Buntstifte."
+    },
+    {
+     "t": "box",
+     "kw": "PLAN",
+     "title": "Dein Detektivplan",
+     "lines": [
+      "1. Lies die kurze Erklärung. 2. Rechne das Beispiel mit. 3. Löse die Aufgaben. 4. Markiere am Ende, wie sicher du dich fühlst."
+     ]
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "1",
+       "Teiler und Vielfache",
+       "Zahlenbeziehungen erkennen"
+      ],
+      [
+       "2",
+       "Teilermengen und Vielfachenmengen",
+       "systematisch aufschreiben"
+      ],
+      [
+       "3",
+       "Größter gemeinsamer Teiler (ggT)",
+       "gemeinsam aufteilen"
+      ],
+      [
+       "4",
+       "Kleinstes gemeinsames Vielfaches (kgV)",
+       "gemeinsame Zeitpunkte finden"
+      ],
+      [
+       "5",
+       "Teilbarkeitsregeln",
+       "ohne Division prüfen"
+      ],
+      [
+       "6",
+       "Primzahlen",
+       "besondere Zahlen entdecken"
+      ],
+      [
+       "7",
+       "Primfaktorzerlegung",
+       "Zahlen in Bausteine zerlegen"
+      ],
+      [
+       "8",
+       "ggT und kgV mit Primfaktoren",
+       "schnell und sicher berechnen"
+      ]
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "ZEIT",
+     "title": "Empfohlener Umfang",
+     "lines": [
+      "8 bis 10 Unterrichtsstunden à 45 Minuten. Die Vertiefung und die Knobelstationen sind Zusatzmaterial."
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Vor dem Start: Was weißt du schon?",
+     "opts": [
+      "Das kann ich schon",
+      "Ich bin unsicher",
+      "Das ist neu"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Start-Check",
+     "body": [
+      "Schreibe je ein Beispiel für eine Zahl, die durch 2, durch 5 und durch 10 teilbar ist."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "1",
+     "title": "Teiler und Vielfache",
+     "ziel": "Ziel: Du erkennst, wann eine Zahl Teiler oder Vielfaches einer anderen Zahl ist.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Die Sporthalle als Zahlenlabor"
+    },
+    {
+     "t": "p",
+     "text": "24 Kinder sollen in gleich große Teams eingeteilt werden. Es darf niemand übrig bleiben. Mögliche Teamgrößen sind 1, 2, 3, 4, 6, 8, 12 und 24. Diese Zahlen heißen Teiler von 24."
+    },
+    {
+     "t": "box",
+     "kw": "MERKE",
+     "title": "Teiler",
+     "lines": [
+      "Eine Zahl ist ein Teiler, wenn beim Teilen kein Rest bleibt. Beispiel: 6 ist ein Teiler von 24, denn 24 : 6 = 4."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Wenn du die 6er-Reihe weiterzählst, erhältst du 6, 12, 18, 24, 30, ... Diese Zahlen heißen Vielfache von 6."
+    },
+    {
+     "t": "box",
+     "kw": "MERKE",
+     "title": "Vielfache",
+     "lines": [
+      "Vielfache entstehen durch Multiplizieren: 6 · 1 = 6, 6 · 2 = 12, 6 · 3 = 18, ... Jede Zahl hat unendlich viele Vielfache."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Eine Beziehung – zwei Sätze:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "4 ist ein Teiler von 28.",
+       "Gleichzeitig ist 28 ein Vielfaches von 4."
+      ]
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 1",
+     "body": [
+      "Entscheide: Ist die Aussage richtig oder falsch? Begründe kurz.",
+      "a) 5 ist ein Teiler von 35. b) 8 ist ein Teiler von 50. c) 42 ist ein Vielfaches von 7."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 2",
+     "body": [
+      "Notiere die ersten sechs Vielfachen von 4, 7 und 12."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 1: Teiler und Vielfache"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 3",
+     "body": [
+      "Finde alle möglichen Teamgrößen, wenn 18 Kinder ohne Rest aufgeteilt werden sollen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 4",
+     "body": [
+      "Ergänze jeweils drei Zahlen:",
+      "a) 9, 18, 27, ___, ___, ___ b) 14, 28, 42, ___, ___, ___",
+      "c) 25, 50, 75, ___, ___, ___"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 5",
+     "body": [
+      "Welche Zahlen zwischen 20 und 60 sind Vielfache von 8?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 6",
+     "body": [
+      "Setze Teiler oder Vielfaches ein:",
+      "a) 3 ist ein __________ von 21. b) 45 ist ein __________ von 9.",
+      "c) 11 ist ein __________ von 77. d) 100 ist ein __________ von 25."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 7",
+     "body": [
+      "Knobelspur: Eine Zahl ist größer als 30 und kleiner als 50. Sie ist ein Vielfaches von 6 und von 8.",
+      "Welche Zahl ist gesucht?"
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "DAHEIM",
+     "title": "Mini-Hausaufgabe",
+     "lines": [
+      "Suche zu Hause drei Alltagssituationen, in denen etwas gleichmäßig aufgeteilt wird. Notiere die Gesamtzahl und mögliche Gruppengrößen."
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Wie sicher fühlst du dich?",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · Richtig oder falsch?",
+     "body": [
+      "Entscheide und begründe kurz: a) 6 ist ein Teiler von 42. b) 9 ist ein Teiler von 60. c) 56 ist ein Vielfaches von 8."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Vielfache",
+     "body": [
+      "Notiere die ersten sechs Vielfachen von 5, 8 und 11."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Teamgrößen",
+     "body": [
+      "Finde alle möglichen Teamgrößen, wenn 24 Kinder ohne Rest aufgeteilt werden sollen."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "2",
+     "title": "Teilermengen und Vielfachenmengen",
+     "ziel": "Ziel: Du schreibst Teiler und Vielfache geordnet als Mengen auf.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Teilerpaare helfen beim Suchen"
+    },
+    {
+     "t": "p",
+     "text": "Um keinen Teiler zu vergessen, suchst du passende Malaufgaben. Für 36 gilt:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "1 · 36",
+       "2 · 18",
+       "3 · 12",
+       "4·9",
+       "6·6"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Daraus entsteht die Teilermenge:"
+    },
+    {
+     "t": "formula",
+     "lines": [
+      "T(36) = {1, 2, 3, 4, 6, 9, 12, 18, 36}"
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "TIPP",
+     "title": "Teilermenge",
+     "lines": [
+      "Beginne mit 1 und der Zahl selbst. Suche dann Teilerpaare. Schreibe jeden Teiler nur einmal und ordne von klein nach groß."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Eine Vielfachenmenge endet nie. Deshalb setzen wir drei Punkte:"
+    },
+    {
+     "t": "formula",
+     "lines": [
+      "V(7) = {7, 14, 21, 28, 35, ...}"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 8",
+     "body": [
+      "Bestimme die Teilermengen T(20), T(32) und T(45). Nutze Teilerpaare."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 9",
+     "body": [
+      "Schreibe jeweils die ersten acht Elemente auf: V(6), V(9) und V(15)."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 2: Mengen lesen und prüfen"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 10",
+     "body": [
+      "In jeder Menge steckt ein Fehler. Finde und verbessere ihn.",
+      "a) T(18) = {1, 2, 3, 6, 8, 9, 18}",
+      "b) T(25) = {1, 5, 10, 25}",
+      "c) V(12) = {12, 24, 36, 46, 60, ...}"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 11",
+     "body": [
+      "Eine rechteckige Fläche besteht aus 24 gleich großen Quadraten. Welche ganzzahligen",
+      "Seitenlängen sind möglich? Zeichne alle verschiedenen Rechtecke."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 12",
+     "body": [
+      "Welche Zahl ist gesucht?",
+      "a) T(?) = {1, 2, 4, 8, 16}",
+      "b) T(?) = {1, 3, 5, 15}",
+      "c) Die ersten drei Vielfachen sind 11, 22, 33."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 13",
+     "body": [
+      "Vergleiche T(12) und T(18). Kreise alle Zahlen ein, die in beiden Mengen vorkommen."
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Wie sicher fühlst du dich?",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · Teilermengen",
+     "body": [
+      "Bestimme die Teilermengen T(16), T(28) und T(36). Nutze Teilerpaare."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Vielfachenmengen",
+     "body": [
+      "Schreibe jeweils die ersten acht Elemente auf: V(4), V(7) und V(12)."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Fehler finden",
+     "body": [
+      "In jeder Menge steckt ein Fehler. Finde und verbessere ihn: a) T(20) = {1, 2, 4, 5, 8, 20} b) V(9) = {9, 18, 27, 35, 45}"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "3",
+     "title": "Der größte gemeinsame Teiler",
+     "ziel": "Ziel: Du bestimmst den ggT und nutzt ihn beim gleichmäßigen Aufteilen.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Gemeinsam – aber so groß wie möglich"
+    },
+    {
+     "t": "p",
+     "text": "Für ein Schulfest gibt es 24 Apfelsäfte und 36 Orangensäfte. Es sollen möglichst viele gleiche Getränkepakete entstehen, ohne dass etwas übrig bleibt."
+    },
+    {
+     "t": "h",
+     "text": "T(24) = {1, 2, 3, 4, 6, 8, 12, 24}"
+    },
+    {
+     "t": "h",
+     "text": "T(36) = {1, 2, 3, 4, 6, 9, 12, 18, 36}"
+    },
+    {
+     "t": "formula",
+     "lines": [
+      "Gemeinsame Teiler: 1, 2, 3, 4, 6, 12. Der größte davon ist 12.",
+      "ggT(24, 36) = 12"
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "MERKE",
+     "title": "ggT",
+     "lines": [
+      "Der größte gemeinsame Teiler ist die größte Zahl, die alle betrachteten Zahlen ohne Rest teilt."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Das bedeutet: Es entstehen 12 gleiche Pakete. In jedes Paket kommen 2 Apfelsäfte und 3 Orangensäfte."
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 14",
+     "body": [
+      "Bestimme mit Teilermengen:",
+      "a) ggT(18, 30) b) ggT(28, 42) c) ggT(32, 48)"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 15",
+     "body": [
+      "Für Geschenkbeutel gibt es 45 rote und 60 blaue Perlen. Wie viele gleiche Beutel können",
+      "höchstens gepackt werden? Wie viele Perlen jeder Farbe sind in einem Beutel?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 3: ggT"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 16",
+     "body": [
+      "Bestimme den ggT.",
+      "a) 12 und 20 b) 21 und 35 c) 48 und 72 d) 36 und 54"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 17",
+     "body": [
+      "Teilerfremd bedeutet: Der ggT ist 1. Prüfe die Zahlenpaare.",
+      "a) 8 und 15 b) 14 und 25 c) 18 und 27 d) 22 und 35"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 18",
+     "body": [
+      "Ein rechteckiger Karton ist 48 cm lang und 36 cm breit. Er soll ohne Rest in möglichst große",
+      "quadratische Karten zerschnitten werden. Wie lang ist eine Seite? Wie viele Karten entstehen?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 19",
+     "body": [
+      "Fehlerdetektivin: Mia schreibt ggT(16, 24) = 4. Erkläre ihren Fehler und gib das richtige Ergebnis",
+      "an."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "SPUR",
+     "title": "Strategiefrage",
+     "lines": [
+      "Geht es um gleich große Gruppen, ohne Rest und so groß oder so viele wie möglich? Dann ist oft der ggT gefragt."
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · ggT mit Teilermengen",
+     "body": [
+      "Bestimme mit Teilermengen: a) ggT(12, 30) b) ggT(24, 40) c) ggT(27, 45)"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Geschenkbeutel",
+     "body": [
+      "Es gibt 36 rote und 48 blaue Perlen. Wie viele gleiche Beutel können höchstens gepackt werden? Wie viele Perlen jeder Farbe sind in einem Beutel?"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Teilerfremd?",
+     "body": [
+      "Prüfe, ob die Zahlen teilerfremd sind: a) 9 und 16 b) 12 und 30 c) 15 und 28"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "4",
+     "title": "Das kleinste gemeinsame Vielfache",
+     "ziel": "Ziel: Du bestimmst das kgV und findest gemeinsame Zeitpunkte.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Wann treffen sich zwei Rhythmen wieder?"
+    },
+    {
+     "t": "p",
+     "text": "Eine Lampe blinkt alle 6 Sekunden, eine zweite alle 8 Sekunden. Beide blinken jetzt gleichzeitig."
+    },
+    {
+     "t": "h",
+     "text": "V(6) = {6, 12, 18, 24, 30, ...}"
+    },
+    {
+     "t": "h",
+     "text": "V(8) = {8, 16, 24, 32, ...}"
+    },
+    {
+     "t": "formula",
+     "lines": [
+      "Das erste gemeinsame Vielfache ist 24.",
+      "kgV(6, 8) = 24"
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "MERKE",
+     "title": "kgV",
+     "lines": [
+      "Das kleinste gemeinsame Vielfache ist die kleinste positive Zahl, die ein Vielfaches aller betrachteten Zahlen ist."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 20",
+     "body": [
+      "Bestimme mit Vielfachenmengen:",
+      "a) kgV(4, 10) b) kgV(6, 9) c) kgV(8, 12)"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 21",
+     "body": [
+      "Zwei Busse starten gleichzeitig. Bus A fährt alle 12 Minuten, Bus B alle 18 Minuten. Nach wie",
+      "vielen Minuten starten sie wieder gemeinsam?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 22",
+     "body": [
+      "Lena braucht für eine Schwimmbahn 30 Sekunden, Sam 24 Sekunden. Beide starten gleichzeitig.",
+      "Nach wie vielen Sekunden kommen sie erstmals wieder gleichzeitig am Startpunkt an?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 4: ggT oder kgV?"
+    },
+    {
+     "t": "box",
+     "kw": "TIPP",
+     "title": "Entscheidungshilfe",
+     "lines": [
+      "Aufteilen ohne Rest? Meist ggT. Wiederholung oder gemeinsamer Zeitpunkt? Meist kgV."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 23",
+     "body": [
+      "Schreibe zuerst ggT oder kgV. Löse dann.",
+      "a) 30 rote und 45 gelbe Stifte werden auf gleiche Sets verteilt.",
+      "b) Zwei Wecker klingeln alle 8 bzw. 14 Minuten.",
+      "c) 42 Äpfel und 56 Birnen werden in gleiche Körbe gepackt."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 24",
+     "body": [
+      "Berechne:",
+      "a) ggT(20, 30) b) kgV(20, 30)",
+      "c) ggT(12, 18) d) kgV(12, 18)",
+      "Was fällt dir beim Vergleich auf?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 25",
+     "body": [
+      "Knobelspur: Finde zwei Zahlen, deren ggT 4 und deren kgV 24 ist. Gibt es mehrere",
+      "Möglichkeiten?"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Wie sicher fühlst du dich?",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · kgV mit Vielfachenmengen",
+     "body": [
+      "Bestimme mit Vielfachenmengen: a) kgV(6, 8) b) kgV(4, 10) c) kgV(9, 12)"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Busse",
+     "body": [
+      "Zwei Busse starten gleichzeitig. Bus A fährt alle 10 Minuten, Bus B alle 15 Minuten. Nach wie vielen Minuten starten sie wieder gemeinsam?"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · ggT oder kgV?",
+     "body": [
+      "Schreibe zuerst ggT oder kgV und löse dann: a) 24 Äpfel und 36 Birnen werden auf gleiche Körbe verteilt. b) Zwei Lampen blinken alle 6 und alle 9 Sekunden."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "5",
+     "title": "Teilbarkeitsregeln",
+     "ziel": "Ziel: Du prüfst Teilbarkeit schnell, ohne die ganze Division auszurechnen.",
+     "dur": "ca. 2 × 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Regeln für Zahlen-Detektivinnen"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "durch",
+       "So erkennst du es",
+       "Beispiel"
+      ],
+      [
+       "2",
+       "Letzte Ziffer: 0, 2, 4, 6 oder 8",
+       "7 346"
+      ],
+      [
+       "5",
+       "Letzte Ziffer: 0 oder 5",
+       "12 315"
+      ],
+      [
+       "10",
+       "Letzte Ziffer: 0",
+       "8 970"
+      ],
+      [
+       "3",
+       "Die Quersumme ist durch 3 teilbar.",
+       "4 572 → 4+5+7+2=18"
+      ],
+      [
+       "9",
+       "Die Quersumme ist durch 9 teilbar.",
+       "6 318 → 6+3+1+8=18"
+      ],
+      [
+       "4",
+       "Die letzten zwei Ziffern sind durch 4 teilbar.",
+       "5 724 → 24 : 4 = 6"
+      ],
+      [
+       "6",
+       "Die Zahl ist durch 2 und durch 3 teilbar.",
+       "2 154"
+      ]
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "WORT",
+     "title": "Quersumme",
+     "lines": [
+      "Addiere alle Ziffern einer Zahl. Beispiel: Die Quersumme von 3 426 ist 3 + 4 + 2 + 6 = 15."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 26",
+     "body": [
+      "Berechne die Quersummen: 738, 4 905, 12 447 und 80 136."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 27",
+     "body": [
+      "Prüfe 7 560 auf Teilbarkeit durch 2, 3, 4, 5, 6, 9 und 10. Begründe mit den Regeln."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 5A: Endziffern und Quersummen"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 28",
+     "body": [
+      "Ordne jede Zahl allen passenden Teilern aus {2, 3, 4, 5, 6, 9, 10} zu:",
+      "234 | 540 | 1 008 | 2 475 | 7 326 | 9 990"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 29",
+     "body": [
+      "Ergänze eine Ziffer, sodass die Aussage stimmt. Finde möglichst mehrere Lösungen.",
+      "a) 47□ ist durch 3 teilbar. b) 8□4 ist durch 4 teilbar.",
+      "c) 35□0 ist durch 9 teilbar. d) 12□ ist durch 6 teilbar."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 30",
+     "body": [
+      "Fehlerdetektivin: Noah sagt: „3 124 ist durch 3 teilbar, weil die letzte Ziffer durch 3 teilbar ist.“",
+      "Erkläre den Fehler und prüfe richtig."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 31",
+     "body": [
+      "Bilde mit den Ziffern 0, 2, 4 und 6 je eine vierstellige Zahl, die",
+      "a) durch 4, b) durch 5, c) durch 6, d) durch 10 teilbar ist. Jede Ziffer darf pro Zahl nur einmal",
+      "vorkommen."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 5B: Regeln kombinieren"
+    },
+    {
+     "t": "box",
+     "kw": "TIPP",
+     "title": "Durch 6 teilbar",
+     "lines": [
+      "Prüfe immer zwei Bedingungen: Die Zahl muss gerade sein und ihre Quersumme muss durch 3 teilbar sein."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 32",
+     "body": [
+      "Welche Zahlen sind durch 6 teilbar? Begründe.",
+      "318 | 425 | 1 206 | 3 330 | 7 814 | 9 999"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 33",
+     "body": [
+      "Entscheide wahr oder falsch. Gib bei einer falschen Aussage ein Gegenbeispiel.",
+      "a) Jede durch 10 teilbare Zahl ist auch durch 5 teilbar.",
+      "b) Jede durch 2 teilbare Zahl ist auch durch 4 teilbar.",
+      "c) Jede durch 9 teilbare Zahl ist auch durch 3 teilbar.",
+      "d) Jede durch 6 teilbare Zahl ist gerade."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 34",
+     "body": [
+      "Wie viele zweistellige Zahlen sind gleichzeitig durch 3 und durch 5 teilbar? Schreibe sie auf."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "b": [
+    {
+     "t": "task",
+     "head": "Aufgabe 35",
+     "body": [
+      "Extra: Begründe, warum ein Produkt durch 5 teilbar ist, sobald mindestens ein Faktor durch 5",
+      "teilbar ist. Nutze ein Beispiel."
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Wie sicher fühlst du dich?",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · Quersummen",
+     "body": [
+      "Berechne die Quersummen: 576, 3 801 und 24 618."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Teilbarkeit prüfen",
+     "body": [
+      "Prüfe 4 320 auf Teilbarkeit durch 2, 3, 4, 5, 6, 9 und 10. Begründe mit den Regeln."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Ziffer ergänzen",
+     "body": [
+      "Ergänze eine Ziffer, sodass die Aussage stimmt: a) 52□ ist durch 3 teilbar. b) 7□6 ist durch 4 teilbar. c) 2□5 ist durch 9 teilbar."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "6",
+     "title": "Primzahlen",
+     "ziel": "Ziel: Du erkennst Primzahlen und unterscheidest sie von zusammengesetzten Zahlen.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Zahlen mit genau zwei Teilern"
+    },
+    {
+     "t": "p",
+     "text": "Die Zahl 13 hat nur die Teiler 1 und 13. Deshalb ist 13 eine Primzahl. Die Zahl 15 hat die Teiler 1, 3, 5 und 15. Sie ist keine Primzahl."
+    },
+    {
+     "t": "box",
+     "kw": "MERKE",
+     "title": "Primzahl",
+     "lines": [
+      "Eine Primzahl hat genau zwei verschiedene Teiler: 1 und sich selbst. Die Zahl 1 ist keine Primzahl, weil sie nur einen Teiler hat."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Primzahlen bis 50:"
+    },
+    {
+     "t": "p",
+     "text": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 Die 2 ist die einzige gerade Primzahl. Jede andere gerade Zahl ist durch 2 teilbar und hat deshalb mehr als zwei Teiler."
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 36",
+     "body": [
+      "Markiere die Primzahlen und begründe bei den übrigen Zahlen mit einem zusätzlichen Teiler:",
+      "21 | 23 | 31 | 39 | 47 | 51 | 67 | 69"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 37",
+     "body": [
+      "Schreibe alle Primzahlen zwischen 50 und 80 auf. Nutze die Teilbarkeitsregeln zum Prüfen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 38",
+     "body": [
+      "Erkläre in eigenen Worten, warum 1 keine Primzahl ist."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "b": [
+    {
+     "t": "h",
+     "text": "Das Sieb des Eratosthenes"
+    },
+    {
+     "t": "p",
+     "text": "Mit diesem Verfahren findest du systematisch alle Primzahlen bis 100."
+    },
+    {
+     "t": "p",
+     "text": "1. Streiche die 1. 2. Kreise die 2 ein und streiche alle weiteren Vielfachen von 2. 3. Kreise die nächste freie Zahl ein und streiche ihre Vielfachen. 4. Wiederhole das Verfahren."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      [
+       "21",
+       "22",
+       "23",
+       "24",
+       "25",
+       "26",
+       "27",
+       "28",
+       "29",
+       "30"
+      ],
+      [
+       "31",
+       "32",
+       "33",
+       "34",
+       "35",
+       "36",
+       "37",
+       "38",
+       "39",
+       "40"
+      ],
+      [
+       "41",
+       "42",
+       "43",
+       "44",
+       "45",
+       "46",
+       "47",
+       "48",
+       "49",
+       "50"
+      ],
+      [
+       "51",
+       "52",
+       "53",
+       "54",
+       "55",
+       "56",
+       "57",
+       "58",
+       "59",
+       "60"
+      ],
+      [
+       "61",
+       "62",
+       "63",
+       "64",
+       "65",
+       "66",
+       "67",
+       "68",
+       "69",
+       "70"
+      ],
+      [
+       "71",
+       "72",
+       "73",
+       "74",
+       "75",
+       "76",
+       "77",
+       "78",
+       "79",
+       "80"
+      ],
+      [
+       "81",
+       "82",
+       "83",
+       "84",
+       "85",
+       "86",
+       "87",
+       "88",
+       "89",
+       "90"
+      ],
+      [
+       "91",
+       "92",
+       "93",
+       "94",
+       "95",
+       "96",
+       "97",
+       "98",
+       "99",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 39",
+     "body": [
+      "Welche Muster entdeckst du? Notiere zwei Beobachtungen zu den Primzahlen bis 100."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 6: Primzahlen entdecken"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 40",
+     "body": [
+      "Finde alle Primzahlzwillinge bis 50. Das sind Primzahlpaare mit dem Abstand 2, zum Beispiel 11",
+      "und 13."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 41",
+     "body": [
+      "Goldbach-Spur: Schreibe jede gerade Zahl als Summe zweier Primzahlen.",
+      "a) 18 b) 24 c) 30 d) 42 e) 60",
+      "Finde jeweils möglichst zwei verschiedene Zerlegungen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 42",
+     "body": [
+      "Tim behauptet: „Nach jedem Vielfachen von 6 kommt eine Primzahl.“ Finde ein Gegenbeispiel."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 43",
+     "body": [
+      "Erfinde ein Primzahlrätsel mit drei Hinweisen. Tausche es mit einer anderen Person."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "b": [
+    {
+     "t": "box",
+     "kw": "EXTRA",
+     "title": "Forscherfrage",
+     "lines": [
+      "Warum können Primzahlen größer als 5 niemals auf 0, 2, 4, 5, 6 oder 8 enden? Begründe mit Teilbarkeitsregeln."
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · Primzahl oder nicht?",
+     "body": [
+      "Markiere die Primzahlen und begründe bei den übrigen Zahlen mit einem zusätzlichen Teiler: 27 | 29 | 33 | 37 | 41 | 49 | 57 | 61"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Primzahlen",
+     "body": [
+      "Schreibe alle Primzahlen zwischen 80 und 110 auf."
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Goldbach",
+     "body": [
+      "Schreibe als Summe zweier Primzahlen: a) 20 b) 32 c) 50"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "7",
+     "title": "Primfaktorzerlegung",
+     "ziel": "Ziel: Du zerlegst zusammengesetzte Zahlen vollständig in Primfaktoren.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Die Bausteine einer Zahl"
+    },
+    {
+     "t": "p",
+     "text": "Jede zusammengesetzte Zahl lässt sich als Produkt von Primzahlen schreiben. Ein Teilerbaum hilft dir dabei."
+    },
+    {
+     "t": "pre",
+     "text": "      84                                                  84\n↙          ↘                                          ↙        ↘\n7         12                                          2       42\n      ↙ ↘                                                 ↙ ↘\n      3       4                                           6     7\n          ↙↘                                              ↙↘\n          2    2                                          2 3"
+    },
+    {
+     "t": "h",
+     "text": "Beide Wege führen zu denselben Primfaktoren:"
+    },
+    {
+     "t": "formula",
+     "lines": [
+      "84 = 2 · 2 · 3 · 7 = 2² · 3 · 7"
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "CHECK",
+     "title": "Fertig zerlegt?",
+     "lines": [
+      "Stoppe erst, wenn an jedem Ast eine Primzahl steht. Sortiere die Primfaktoren und fasse gleiche Faktoren mit Potenzen zusammen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 44",
+     "body": [
+      "Zeichne je einen Teilerbaum und gib die Primfaktorzerlegung an:",
+      "a) 36 b) 60 c) 90"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 45",
+     "body": [
+      "Welche Zahl ist gesucht?",
+      "a) 2 · 2 · 5 · 7 b) 3² · 5 c) 2⁴ · 3"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 7: Primfaktoren"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 46",
+     "body": [
+      "Zerlege vollständig in Primfaktoren und nutze danach Potenzschreibweise:",
+      "a) 48 b) 72 c) 100 d) 126 e) 180"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 47",
+     "body": [
+      "Fehlerdetektivin: Prüfe und verbessere.",
+      "a) 54 = 6 · 9 ist eine Primfaktorzerlegung.",
+      "b) 120 = 2 · 2 · 2 · 3 · 5.",
+      "c) 75 = 3 · 25.",
+      "d) 98 = 2 · 7²."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 48",
+     "body": [
+      "Finde alle Zahlen bis 100, deren Primfaktorzerlegung nur aus Zweien besteht."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "b": [
+    {
+     "t": "task",
+     "head": "Aufgabe 49",
+     "body": [
+      "Finde zwei verschiedene Teilerbäume für 180. Vergleiche die Endergebnisse."
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "q": "Wie sicher fühlst du dich?",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "selfcheck",
+     "opts": [
+      "sicher",
+      "fast sicher",
+      "noch üben"
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · Teilerbaum",
+     "body": [
+      "Zeichne je einen Teilerbaum und gib die Primfaktorzerlegung an: a) 48 b) 84 c) 150"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Welche Zahl?",
+     "body": [
+      "Welche Zahl ist gesucht? a) 2 · 3 · 3 · 7 b) 2² · 5² c) 3³ · 2"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Fehlerdetektiv",
+     "body": [
+      "Prüfe und verbessere: a) 60 = 4 · 15 ist eine Primfaktorzerlegung. b) 90 = 2 · 3² · 5."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "b": [
+    {
+     "t": "lesson",
+     "num": "8",
+     "title": "ggT und kgV mit Primfaktoren",
+     "ziel": "Ziel: Du nutzt Primfaktorzerlegungen für größere Zahlen.",
+     "dur": "ca. 45 Min."
+    },
+    {
+     "t": "h",
+     "text": "Gemeinsame und fehlende Bausteine"
+    },
+    {
+     "t": "h",
+     "text": "Wir zerlegen 36 und 48:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "36 = 2² · 3²",
+       "48 = 2⁴ · 3"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "ggT mit Primfaktoren Nimm nur Primfaktoren, die in beiden Zahlen vorkommen – jeweils so oft, wie sie weniger ggT oft vorkommen. ggT(36, 48) = 2² · 3 = 12"
+    },
+    {
+     "t": "p",
+     "text": "kgV mit Primfaktoren kgV Nimm alle vorkommenden Primfaktoren – jeweils so oft, wie sie häufiger vorkommen. kgV(36, 48) = 2⁴ · 3² = 144"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 50",
+     "body": [
+      "Zerlege zuerst in Primfaktoren. Berechne dann ggT und kgV.",
+      "a) 24 und 40 b) 30 und 45 c) 42 und 70"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 51",
+     "body": [
+      "Berechne ggT(72, 108) und kgV(72, 108). Markiere in den Zerlegungen, welche Faktoren du",
+      "jeweils verwendest."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "b": [
+    {
+     "t": "h",
+     "text": "Training 8: Sicher mit Primfaktoren"
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 52",
+     "body": [
+      "Bestimme mit Primfaktorzerlegung:",
+      "a) ggT(84, 126) b) kgV(84, 126)",
+      "c) ggT(96, 144) d) kgV(96, 144)"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 53",
+     "body": [
+      "Drei Lampen blinken alle 12, 18 und 30 Sekunden. Nach wie vielen Sekunden blinken alle drei",
+      "wieder gemeinsam?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 54",
+     "body": [
+      "Aus 72 roten, 96 blauen und 120 gelben Perlen sollen möglichst viele gleiche Ketten entstehen.",
+      "Wie viele Ketten sind möglich? Wie viele Perlen jeder Farbe enthält eine Kette?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "b": [
+    {
+     "t": "task",
+     "head": "Aufgabe 55",
+     "body": [
+      "Prüfspur: Für zwei Zahlen a und b gilt a · b = ggT(a,b) · kgV(a,b). Prüfe die Aussage an 18 und",
+      "24."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "TIPP",
+     "title": "Strategie",
+     "lines": [
+      "Bei kleinen Zahlen sind Mengen oft schnell. Bei größeren Zahlen ist die Primfaktorzerlegung meist übersichtlicher."
+     ]
+    },
+    {
+     "t": "endcheck",
+     "aug": 1
+    },
+    {
+     "t": "hwhead",
+     "aug": 1
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 1 · ggT und kgV",
+     "body": [
+      "Zerlege zuerst in Primfaktoren. Berechne dann ggT und kgV: a) 18 und 30 b) 28 und 42"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 2 · Lampen",
+     "body": [
+      "Drei Lampen blinken alle 8, 12 und 20 Sekunden. Nach wie vielen Sekunden blinken alle drei wieder gemeinsam?"
+     ]
+    },
+    {
+     "t": "task",
+     "hw": 1,
+     "aug": 1,
+     "head": "Hausaufgabe 3 · Prüfspur",
+     "body": [
+      "Prüfe an 12 und 20: a · b = ggT(a, b) · kgV(a, b)."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "b": [
+    {
+     "t": "h",
+     "text": "Großes Detektivtraining"
+    },
+    {
+     "t": "p",
+     "text": "Entscheide selbst, welche Strategie passt. Schreibe deine Rechenwege ordentlich auf."
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 56",
+     "body": [
+      "Welche Zahl passt zu allen Hinweisen?",
+      "• Sie liegt zwischen 40 und 70.",
+      "• Sie ist durch 3 und durch 4 teilbar.",
+      "• Sie ist kein Vielfaches von 5.",
+      "• Ihre Quersumme ist 12."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 57",
+     "body": [
+      "Eine Klasse hat 28 Schülerinnen und Schüler. Für Stationen sollen gleich große Gruppen",
+      "entstehen. Welche Gruppengrößen sind möglich? Welche Größe würdest du für Gruppen mit",
+      "mindestens 3 und höchstens 7 Kindern wählen?"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 58",
+     "body": [
+      "In einem Spiel erscheinen ein Stern alle 15 Sekunden und ein Blitz alle 24 Sekunden. Beide",
+      "erscheinen um 10:00:00 Uhr gleichzeitig. Zu welchen drei nächsten Zeitpunkten erscheinen sie",
+      "gemeinsam?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "b": [
+    {
+     "t": "task",
+     "head": "Aufgabe 59",
+     "body": [
+      "Zerlege 360 in Primfaktoren. Bestimme danach alle Teiler von 360, die kleiner als 20 sind."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Aufgabe 60",
+     "body": [
+      "Erfinde eine Sachaufgabe, bei der der ggT gebraucht wird, und eine zweite, bei der das kgV",
+      "gebraucht wird."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "b": [
+    {
+     "t": "h",
+     "text": "Knobelstationen"
+    },
+    {
+     "t": "p",
+     "text": "Diese Aufgaben sind freiwillig. Probiere aus, zeichne, notiere Vermutungen und begründe."
+    },
+    {
+     "t": "task",
+     "head": "Knobelstation K1",
+     "body": [
+      "Eine Zahl hat genau drei Teiler. Welche Form muss sie haben? Finde fünf Beispiele."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Knobelstation K2",
+     "body": [
+      "Finde alle Zahlen unter 50 mit genau vier Teilern. Ordne deine Ergebnisse und suche ein Muster."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Knobelstation K3",
+     "body": [
+      "Zwei Zahlen haben den ggT 6 und das kgV 180. Finde möglichst viele Zahlenpaare."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Knobelstation K4",
+     "body": [
+      "Eine Zahl ist durch 2, 3, 4, 5 und 6 teilbar, aber kleiner als 200. Welche Zahlen sind möglich?"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "b": [
+    {
+     "t": "task",
+     "head": "Knobelstation K5",
+     "body": [
+      "Erkläre, warum jede zusammengesetzte Zahl mindestens einen Primteiler besitzt."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "b": [
+    {
+     "t": "h",
+     "text": "Kapiteltest: Teilbarkeit"
+    },
+    {
+     "t": "p",
+     "text": "Arbeite ohne Hilfe. Plane etwa 35 Minuten ein."
+    },
+    {
+     "t": "task",
+     "head": "1 | Vielfache",
+     "body": [
+      "Gib die ersten fünf Vielfachen von 14 an."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "2 | Teilermenge",
+     "body": [
+      "Bestimme T(48)."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "3 | ggT und kgV",
+     "body": [
+      "Berechne mit einer passenden Methode:",
+      "a) ggT(36, 60) b) kgV(12, 18)"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "4 | Primzahlen",
+     "body": [
+      "Welche Zahlen sind Primzahlen? 17 | 27 | 31 | 49 | 53 | 57. Begründe bei den anderen Zahlen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "5 | Teilbarkeitsregeln",
+     "body": [
+      "Prüfe 8 316 auf Teilbarkeit durch 2, 3, 4, 5, 6, 9 und 10. Begründe."
+     ]
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "b": [
+    {
+     "t": "h",
+     "text": "Kapiteltest: Teilbarkeit – Seite 2"
+    },
+    {
+     "t": "task",
+     "head": "6 | Primfaktorzerlegung",
+     "body": [
+      "Zeichne einen Teilerbaum für 180 und schreibe die Primfaktorzerlegung mit Potenzen."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "7 | Primfaktoren nutzen",
+     "body": [
+      "Berechne ggT(90, 150) und kgV(90, 150) mithilfe der Primfaktorzerlegung."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "8 | Sachaufgabe",
+     "body": [
+      "Für ein Turnier gibt es 48 Wasserflaschen und 72 Müsliriegel. Es sollen möglichst viele identische",
+      "Versorgungspakete entstehen.",
+      "a) Wie viele Pakete sind möglich?",
+      "b) Was enthält jedes Paket?",
+      "c) Erkläre, warum du ggT oder kgV verwendest."
+     ]
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Punkte",
+       "0–12",
+       "13–19",
+       "20–25",
+       "26–30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "b": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Einschätzung",
+       "noch üben",
+       "auf gutem Weg",
+       "sicher",
+       "sehr sicher"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "b": [
+    {
+     "t": "h",
+     "text": "Mein Lernstand"
+    },
+    {
+     "t": "p",
+     "text": "Kreuze ehrlich an. So weißt du, was du schon kannst und was du noch üben möchtest."
+    },
+    {
+     "t": "rates",
+     "head": [
+      "Ich kann ...",
+      "sicher",
+      "fast",
+      "noch üben"
+     ],
+     "items": [
+      "Vielfache einer Zahl angeben.",
+      "die Teilermenge einer Zahl vollständig bestimmen.",
+      "den ggT mit Teilermengen oder Primfaktoren bestimmen.",
+      "das kgV mit Vielfachenmengen oder Primfaktoren bestimmen.",
+      "entscheiden, ob in einer Sachaufgabe ggT oder kgV gebraucht wird.",
+      "Teilbarkeit durch 2, 3, 4, 5, 6, 9 und 10 prüfen.",
+      "Primzahlen erkennen und erklären, warum 1 keine Primzahl ist.",
+      "einen Teilerbaum zeichnen.",
+      "eine Zahl in Primfaktoren zerlegen.",
+      "meinen Rechenweg verständlich erklären."
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Meine Rückschau",
+     "body": [
+      "Darauf bin ich stolz:"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Mein nächster Schritt",
+     "body": [
+      "Das möchte ich noch üben:"
+     ]
+    },
+    {
+     "t": "task",
+     "head": "Mein Tipp an mich selbst",
+     "body": [
+      "Meine beste Detektivstrategie war:"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "b": [
+    {
+     "t": "h",
+     "text": "Wissen kompakt"
+    },
+    {
+     "t": "p",
+     "text": "Diese Seite kannst du beim Üben als Nachschlageblatt verwenden."
+    },
+    {
+     "t": "box",
+     "kw": "1",
+     "title": "Teiler",
+     "lines": [
+      "Teiler teilen eine Zahl ohne Rest. T(12) = {1, 2, 3, 4, 6, 12}."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "2",
+     "title": "Vielfache",
+     "lines": [
+      "Vielfache entstehen durch Multiplizieren. V(5) = {5, 10, 15, 20, ...}."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "3",
+     "title": "ggT",
+     "lines": [
+      "Größter gemeinsamer Teiler: größte Zahl, die alle Zahlen teilt."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "4",
+     "title": "kgV",
+     "lines": [
+      "Kleinstes gemeinsames Vielfaches: kleinste positive Zahl, die Vielfaches aller Zahlen ist."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "5",
+     "title": "Primzahl",
+     "lines": [
+      "Genau zwei Teiler: 1 und sich selbst. Die 1 ist keine Primzahl."
+     ]
+    },
+    {
+     "t": "box",
+     "kw": "6",
+     "title": "Primfaktorzerlegung",
+     "lines": [
+      "Zerlege so lange, bis nur noch Primzahlen als Faktoren übrig sind."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Teilbarkeitsregeln in Kurzform"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "2",
+       "Endziffer gerade"
+      ],
+      [
+       "3",
+       "Quersumme durch 3 teilbar"
+      ],
+      [
+       "4",
+       "letzte zwei Ziffern durch 4 teilbar"
+      ],
+      [
+       "5",
+       "Endziffer 0 oder 5"
+      ],
+      [
+       "6",
+       "durch 2 und durch 3 teilbar"
+      ],
+      [
+       "9",
+       "Quersumme durch 9 teilbar"
+      ],
+      [
+       "10",
+       "Endziffer 0"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Du hast Kapitel 1 abgeschlossen. Stark ist nicht, alles sofort zu können – stark ist, den eigenen nächsten Schritt zu kennen."
+    }
+   ]
+  }
+ ]
+}
